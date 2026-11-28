@@ -8,11 +8,13 @@ Published November 28, 2026 by [Get Contract Alerts](https://getcontractalerts.c
 
 | Work | Current opportunities | Bid-review guide | Free worksheet |
 | --- | --- | --- | --- |
-| Janitorial and custodial | [NAICS 561720 contracts](https://getcontractalerts.com/us/janitorial-contracts) | [Scope, staffing and BPA orders](https://getcontractalerts.com/guides/federal-janitorial-bid-checklist) | [CSV](worksheets/federal-janitorial-bid-review.csv) |
-| Plumbing, heating and air conditioning | [NAICS 238220 contracts](https://getcontractalerts.com/us/hvac-contracts) | [Systems, access and amendments](https://getcontractalerts.com/guides/federal-hvac-bid-checklist) | [CSV](worksheets/federal-hvac-bid-review.csv) |
-| Landscaping and grounds maintenance | [NAICS 561730 contracts](https://getcontractalerts.com/us/grounds-maintenance-contracts) | [Sites, seasons and snow](https://getcontractalerts.com/guides/federal-grounds-maintenance-bid-checklist) | [CSV](worksheets/federal-grounds-bid-review.csv) |
+| Janitorial and custodial | [NAICS 561720 contracts](https://getcontractalerts.com/us/janitorial-contracts) | [Scope, staffing and BPA orders](https://getcontractalerts.com/guides/federal-janitorial-bid-checklist) | [CSV](worksheets/federal-janitorial-bid-review.csv) / [Print PDF](worksheets/federal-janitorial-bid-review.pdf) |
+| Plumbing, heating and air conditioning | [NAICS 238220 contracts](https://getcontractalerts.com/us/hvac-contracts) | [Systems, access and amendments](https://getcontractalerts.com/guides/federal-hvac-bid-checklist) | [CSV](worksheets/federal-hvac-bid-review.csv) / [Print PDF](worksheets/federal-hvac-bid-review.pdf) |
+| Landscaping and grounds maintenance | [NAICS 561730 contracts](https://getcontractalerts.com/us/grounds-maintenance-contracts) | [Sites, seasons and snow](https://getcontractalerts.com/guides/federal-grounds-maintenance-bid-checklist) | [CSV](worksheets/federal-grounds-bid-review.csv) / [Print PDF](worksheets/federal-grounds-bid-review.pdf) |
 
 Open a worksheet in your spreadsheet app. For each item, record the source document and revision, then the missing information or next action. Keep site visits, questions and proposal deadlines in separate calendar entries with their time zones.
+
+For a paper review, print the matching PDF on US Letter. Each one-page form contains the same eight review checks as its CSV, with document-revision and deadline fields plus ruled space for notes and next actions. The [printable manifest](worksheets/federal-bid-review-manifest-20261128.json) links each PDF to its source CSV hash and guide.
 
 ## Janitorial: read the service schedule and ordering terms together
 
