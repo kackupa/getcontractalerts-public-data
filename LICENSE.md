@@ -7,3 +7,7 @@ Attribute this aggregation to Contract Alerts and link to the dated snapshot use
 UK public sector information is reused under the Open Government Licence v3.0 where applicable. TED notice data: © European Union, subject to the [TED legal notice](https://ted.europa.eu/en/legal-notice). National sources retain their own reuse terms. This repository distributes aggregate counts rather than full notice text.
 
 Reuse remains subject to that licence and its exclusions. This publication contains no tender attachments or third-party document rights. The Contract Alerts name and brand are identifiers; this data publication does not grant trademark rights, imply endorsement, or license the private Contract Alerts application source code.
+
+## US federal facilities resources
+
+The US facilities batch adds selected public SAM.gov notice metadata and official notice URLs, alongside our original review text, worksheets and industry counts. The source is the daily public Contract Opportunities extract. Source metadata retains its source terms; the repository licence covers our original text and aggregation. See [SAM.gov terms of use](https://sam.gov/about/terms-of-use) and the dated snapshot’s source and capture fields.

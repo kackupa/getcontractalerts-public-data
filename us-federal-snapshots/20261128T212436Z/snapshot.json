@@ -1,0 +1,479 @@
+{
+  "observed_utc": "2026-11-28T21:24:36.516149+00:00",
+  "source_modified": "2026-11-28T04:30:20+00:00",
+  "source": "https://sam.gov/data-services/Contract%20Opportunities/daily",
+  "counts": {
+    "561720": 11,
+    "238220": 25,
+    "561730": 8
+  },
+  "rows": [
+    {
+      "title": "Research Triangle Park Forestry Sciences Laboratory HVAC Repair",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / FOREST SERVICE / SOUTHERN RESEARCH STATION",
+      "official_notice_url": "https://sam.gov/opp/c21abfebfc5d4ee1a6b74dffe96d5bdf/view",
+      "response_deadline": "2026-12-01T17:00:00-05:00",
+      "naics": "238220",
+      "state": "NC",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Repair Sanitary Waste Piping at the Mann-Grandstaff VA Medical Center",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 260-NETWORK CONTRACT OFFICE 20 (36C260)",
+      "official_notice_url": "https://sam.gov/opp/33ec88e000334f018234fcabcf0c4e88/view",
+      "response_deadline": "2026-12-02T09:00:00-08:00",
+      "naics": "238220",
+      "state": "WA",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "Z2NZ--Turn Key Chiller Equipment (Purchase and Install)",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 256-NETWORK CONTRACT OFFICE 16 (36C256)",
+      "official_notice_url": "https://sam.gov/opp/77d57dfd63c54ce4a797e7573415bebb/view",
+      "response_deadline": "2026-12-02T10:00:00-06:00",
+      "naics": "238220",
+      "state": "NC",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "CON | Z1DA | REPLACE OR CHILLERS | 580-23-105 | SOLICITATION",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 256-NETWORK CONTRACT OFFICE 16 (36C256)",
+      "official_notice_url": "https://sam.gov/opp/810015404c5c4209a599180812995e67/view",
+      "response_deadline": "2026-12-02T14:00:00-06:00",
+      "naics": "238220",
+      "state": "TX",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "4130--Chiller Compressor Replacement at the Edward Hines Jr. VA Hospital (Hines) Building 228",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 252-NETWORK CONTRACT OFFICE 12 (36C252)",
+      "official_notice_url": "https://sam.gov/opp/356844aa4dfe401da0c9186aa3e03e85/view",
+      "response_deadline": "2026-12-03T10:00:00-06:00",
+      "naics": "238220",
+      "state": "IL",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "Chiller Preventative Maintenance Services",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 248-NETWORK CONTRACT OFFICE 8 (36C248)",
+      "official_notice_url": "https://sam.gov/opp/003ae35990da41e89edfb102f6b9cda0/view",
+      "response_deadline": "2026-12-03T12:00:00-05:00",
+      "naics": "238220",
+      "state": "FL",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Tonasket Ranger Station HVAC Replacement Building 2007",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / FOREST SERVICE / USDA FOREST SERVICE",
+      "official_notice_url": "https://sam.gov/opp/437677f94aab4f34a7733c8d9b90ec46/view",
+      "response_deadline": "2026-12-03T17:00:00-08:00",
+      "naics": "238220",
+      "state": "WA",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Radiant Heating Panel Replacement",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / NETWORK CONTRACT OFFICE 19 (36C259)",
+      "official_notice_url": "https://sam.gov/opp/fbc78696b6664ac4b7cf9fa0d88ed616/view",
+      "response_deadline": "2026-12-04T12:00:00-07:00",
+      "naics": "238220",
+      "state": "CO",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Preventative Maintenance, Inspection, & Repair Services For Gov-Owned Fume Hoods/Equipment",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 262-NETWORK CONTRACT OFFICE 22 (36C262)",
+      "official_notice_url": "https://sam.gov/opp/0213532c0e6045ea83cfd31eb9ed9b34/view",
+      "response_deadline": "2026-12-04T17:00:00-08:00",
+      "naics": "238220",
+      "state": "CA",
+      "set_aside": "SDVOSBS: Service-Disabled Veteran-Owned Small Business (SDVOSB) Sole Source (FAR 19.14)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Water treatment installation",
+      "buyer": "HOMELAND SECURITY, DEPARTMENT OF / US COAST GUARD / BASE BOSTON",
+      "official_notice_url": "https://sam.gov/opp/785fc85e18aa41a78b3af01bbd96bcb2/view",
+      "response_deadline": "2026-12-07T12:00:00-05:00",
+      "naics": "238220",
+      "state": "MA",
+      "set_aside": "NONE: No Set aside used",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "12445127B0002 AZ Halfmoon Ranch House HVAC Installation",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / FOREST SERVICE / USDA-FS, CSA EAST 11",
+      "official_notice_url": "https://sam.gov/opp/204195067ff346048a092eca7b88cdd4/view",
+      "response_deadline": "2026-12-07T13:00:00-06:00",
+      "naics": "238220",
+      "state": "AZ",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "*****UPDATE SOW***** USCG TRACEN PETALUMA MONTHLY BOILER MAINTENANCE",
+      "buyer": "HOMELAND SECURITY, DEPARTMENT OF / US COAST GUARD / TRACEN PETALUMA",
+      "official_notice_url": "https://sam.gov/opp/dc256b2991d9467e90941ee1c3188cb7/view",
+      "response_deadline": "2026-12-07T15:00:00-05:00",
+      "naics": "238220",
+      "state": "CA",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "H141--Animal Lab Air Changes per Hour (ACH) & Pressure Testing",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 246-NETWORK CONTRACTING OFFICE 6 (36C246)",
+      "official_notice_url": "https://sam.gov/opp/fe01a4790df44d59b0ee71e031080649/view",
+      "response_deadline": "2026-12-07T17:00:00-05:00",
+      "naics": "238220",
+      "state": "VA",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "REMOVE AND REPLACE 13 PROPANE REGULATORS, USCG STA FIRE ISLAND HOUSING, BABYLON, NY 11702-4602",
+      "buyer": "HOMELAND SECURITY, DEPARTMENT OF / US COAST GUARD / BASE BOSTON",
+      "official_notice_url": "https://sam.gov/opp/f1d0674e9de64955b0c327a1e89bd8f6/view",
+      "response_deadline": "2026-12-07T17:00:00-05:00",
+      "naics": "238220",
+      "state": "NY",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "CON | Z2DA | REPLACE CHILLER 1 B104 | 580-24-111 | SOLICITATION",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 256-NETWORK CONTRACT OFFICE 16 (36C256)",
+      "official_notice_url": "https://sam.gov/opp/16567730ff5e4a9c84b882059d6160b8/view",
+      "response_deadline": "2026-12-08T02:00:00-06:00",
+      "naics": "238220",
+      "state": "TX",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "GAOA Star Meadows MEP Repairs Utility Installations Flathead NF",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / FOREST SERVICE / USDA FOREST SERVICE",
+      "official_notice_url": "https://sam.gov/opp/6a44e357e41d48c993205e9523aa3de8/view",
+      "response_deadline": "2026-12-08T15:00:00-07:00",
+      "naics": "238220",
+      "state": "MT",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Z1DA--Project 695-24-107 Replace Boilers 4 and 5 Clement J. Zablocki, VA Medical Center 5000 West National Avenue Milwaukee, WI 53295",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 252-NETWORK CONTRACT OFFICE 12 (36C252)",
+      "official_notice_url": "https://sam.gov/opp/a9bc8001b31046a8ad4d6a8db7cfec2c/view",
+      "response_deadline": "2026-12-09T11:00:00-06:00",
+      "naics": "238220",
+      "state": "",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "Generator Maintenance Service",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 246-NETWORK CONTRACTING OFFICE 6 (36C246)",
+      "official_notice_url": "https://sam.gov/opp/c5147e98931e4531b0a0d4bd5595ead9/view",
+      "response_deadline": "2026-12-11T12:00:00-05:00",
+      "naics": "238220",
+      "state": "VA",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "NTX Energy Center Heaters, Fans & Light Replacement",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 257-NETWORK CONTRACT OFFICE 17 (36C257)",
+      "official_notice_url": "https://sam.gov/opp/25167cab36ad489a8c8ae4ec7b508517/view",
+      "response_deadline": "2026-12-14T13:00:00-06:00",
+      "naics": "238220",
+      "state": "TX",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "NTX VAMC Utility Tunnel Pump Room",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 257-NETWORK CONTRACT OFFICE 17 (36C257)",
+      "official_notice_url": "https://sam.gov/opp/b458a55a68254471a20b39660b0c980f/view",
+      "response_deadline": "2026-12-16T10:00:00-06:00",
+      "naics": "238220",
+      "state": "TX",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "J041--RFQ-SDVOSB-Metasys Building Automation System Johnson Controls Services",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 256-NETWORK CONTRACT OFFICE 16 (36C256)",
+      "official_notice_url": "https://sam.gov/opp/dba13783e1a64ab4b9f729b5145923f4/view",
+      "response_deadline": "2026-12-17T13:00:00-06:00",
+      "naics": "238220",
+      "state": "TX",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "FCC Allenwood - Replace HVAC Units - Project 26Z2BE3",
+      "buyer": "JUSTICE, DEPARTMENT OF / FEDERAL PRISON SYSTEM / BUREAU OF PRISONS / FAO",
+      "official_notice_url": "https://sam.gov/opp/e335cc035eca4ab4a3c462f434d71ec8/view",
+      "response_deadline": "2026-12-18T11:00:00-05:00",
+      "naics": "238220",
+      "state": "PA",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "RFP SC-27-724 Metals Development Steam Replacement",
+      "buyer": "ENERGY, DEPARTMENT OF / AMES LABORATORY - DOE CONTRACTOR",
+      "official_notice_url": "https://sam.gov/opp/26f224dad1a24fd49ab6cb2378022ce1/view",
+      "response_deadline": "2027-01-08T16:00:00-06:00",
+      "naics": "238220",
+      "state": "IA",
+      "set_aside": "NONE: No Set aside used",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "J041--TIERED EVALUATION: Preventive Maintenance and Repair Services for HVAC Water Chillers and Air Handling Units (AHU) at the VA Caribbean Healthcare System (VACHS)",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 248-NETWORK CONTRACT OFFICE 8 (36C248)",
+      "official_notice_url": "https://sam.gov/opp/062dcbc341f14f2d9c35f680dc03588a/view",
+      "response_deadline": "2027-01-12T10:00:00-04:00",
+      "naics": "238220",
+      "state": "",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Amendment CTX Steam Humidifier",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 257-NETWORK CONTRACT OFFICE 17 (36C257)",
+      "official_notice_url": "https://sam.gov/opp/c7b632fe26d848bcb3ab12392f152db3/view",
+      "response_deadline": "2027-07-20T15:00:00-05:00",
+      "naics": "238220",
+      "state": "TX",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Window and Exterior Cleaning - Chalmers P. Wylie VAACC (Columbus, OH)",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 250-NETWORK CONTRACT OFFICE 10 (36C250)",
+      "official_notice_url": "https://sam.gov/opp/10e97575e8544488a195733026ef273e/view",
+      "response_deadline": "2026-12-04T13:30:00-05:00",
+      "naics": "561720",
+      "state": "OH",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "JANITORIAL SERVICES, LINCOLN, IL",
+      "buyer": "COMMERCE, DEPARTMENT OF / NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION / DEPT OF COMMERCE NOAA",
+      "official_notice_url": "https://sam.gov/opp/f6c1f22bd90845638e0aa3c1cac776a1/view",
+      "response_deadline": "2026-12-07T11:00:00-06:00",
+      "naics": "561720",
+      "state": "IL",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "S201--SEMI-ANNUAL WINDOW CLEANING",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 262-NETWORK CONTRACT OFFICE 22 (36C262)",
+      "official_notice_url": "https://sam.gov/opp/ed46a944b4644fb8b2ab4691e808fe8f/view",
+      "response_deadline": "2026-12-07T13:00:00-07:00",
+      "naics": "561720",
+      "state": "CA",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "EOS Custodial Service",
+      "buyer": "DEPT OF DEFENSE / DEPT OF THE AIR FORCE / FA4484 87 CONS PK",
+      "official_notice_url": "https://sam.gov/opp/b700f8f8e20e47c9a9e40ff8fa0b0ad3/view",
+      "response_deadline": "2026-12-08T09:00:00-05:00",
+      "naics": "561720",
+      "state": "NJ",
+      "set_aside": "8A: 8(a) Set-Aside (FAR 19.8)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "S201--Janitorial Floor Services for Bedford VAMC",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 241-NETWORK CONTRACT OFFICE 01 (36C241)",
+      "official_notice_url": "https://sam.gov/opp/a66aab7c5aad4cbf8feef95826163ad6/view",
+      "response_deadline": "2026-12-08T10:00:00-05:00",
+      "naics": "561720",
+      "state": "",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "JANITORIAL SERVICES, NEGAUNEE, MI",
+      "buyer": "COMMERCE, DEPARTMENT OF / NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION / DEPT OF COMMERCE NOAA",
+      "official_notice_url": "https://sam.gov/opp/2a31021d52924d24a938dd35fa3112e5/view",
+      "response_deadline": "2026-12-08T11:00:00-05:00",
+      "naics": "561720",
+      "state": "NY",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "S - Janitorial Services PNW Wenatchee Forestry Sciences Laboratory",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / FOREST SERVICE / USDA-FS, CSA NORTHWEST 3",
+      "official_notice_url": "https://sam.gov/opp/7f80d7250f454d9ca68a19d15879f064/view",
+      "response_deadline": "2026-12-08T13:00:00-05:00",
+      "naics": "561720",
+      "state": "WA",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Janitorial Services for Edinburg, TX",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / ANIMAL AND PLANT HEALTH INSPECTION SERVICE / MRPBS MINNEAPOLIS MN",
+      "official_notice_url": "https://sam.gov/opp/d3139a691242433ea9e1d4bc6d7af822/view",
+      "response_deadline": "2026-12-14T12:00:00-05:00",
+      "naics": "561720",
+      "state": "TX",
+      "set_aside": "",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Custodial and Related Services for TSA Location-Dane County Regional Airport, Madison, WI",
+      "buyer": "GENERAL SERVICES ADMINISTRATION / PUBLIC BUILDINGS SERVICE / PBS FACILITIES MANAGEMENT ZONES 1-4 - ZONE 4 BRANCH",
+      "official_notice_url": "https://sam.gov/opp/548771f52e634cbfb7e94e5e2ed00ffc/view",
+      "response_deadline": "2026-12-14T17:00:00-06:00",
+      "naics": "561720",
+      "state": "WI",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "Francis Marion Ranger District Office Janitorial Services",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / FOREST SERVICE / USDA-FS, CSA EAST 3",
+      "official_notice_url": "https://sam.gov/opp/a5d3706f07644fa88780fe9af4e07e70/view",
+      "response_deadline": "2026-12-17T17:00:00-05:00",
+      "naics": "561720",
+      "state": "SC",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Manchester Janitorial Services",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / FOREST SERVICE / USDA-FS, CSA EAST 5",
+      "official_notice_url": "https://sam.gov/opp/ea22f69427304631826237d4ed1e65eb/view",
+      "response_deadline": "2027-01-04T13:00:00-05:00",
+      "naics": "561720",
+      "state": "VT",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "F--19636 COLO INVASIVES TREATMENT",
+      "buyer": "INTERIOR, DEPARTMENT OF THE / DEPARTMENTAL OFFICES / NATIONAL PARK SERVICE CONTRACTING ACTIVITY",
+      "official_notice_url": "https://sam.gov/opp/17b3df01b5224c9b835e3924fd735e14/view",
+      "response_deadline": "2026-12-04T10:00:00-05:00",
+      "naics": "561730",
+      "state": "VA",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "USCG District Northeast Snow Plowing and Ice Management",
+      "buyer": "HOMELAND SECURITY, DEPARTMENT OF / US COAST GUARD / BASE BOSTON",
+      "official_notice_url": "https://sam.gov/opp/77f900b3fb0148cfb450be95c5454d8a/view",
+      "response_deadline": "2026-12-04T10:00:00-05:00",
+      "naics": "561730",
+      "state": "MA",
+      "set_aside": "NONE: No Set aside used",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Snow Removal and Salting Annual Maintenance with 4 (1-year) Option periods at the Crescent House",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 241-NETWORK CONTRACT OFFICE 01 (36C241)",
+      "official_notice_url": "https://sam.gov/opp/7604c17db77542169e2bc984a58e7f8c/view",
+      "response_deadline": "2026-12-07T12:00:00-05:00",
+      "naics": "561730",
+      "state": "MA",
+      "set_aside": "SDVOSBC: Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Grey Towers Historical Site Landscaping Fertilization & Weed Control",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / FOREST SERVICE / USDA FOREST SERVICE",
+      "official_notice_url": "https://sam.gov/opp/bd58642cf84c4f4bb24b2f0edea96e12/view",
+      "response_deadline": "2026-12-07T17:00:00-05:00",
+      "naics": "561730",
+      "state": "PA",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "USMCFP SPRINGFIELD-TREE FELLING SOLICITATION",
+      "buyer": "JUSTICE, DEPARTMENT OF / FEDERAL PRISON SYSTEM / BUREAU OF PRISONS / USMCFP SPRINGFIELD",
+      "official_notice_url": "https://sam.gov/opp/1bf5190d79d1441eb33ab6243dd0e2a3/view",
+      "response_deadline": "2026-12-10T08:00:00-06:00",
+      "naics": "561730",
+      "state": "MO",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "S208--TREE CARE MANAGEMENT SERVICE",
+      "buyer": "VETERANS AFFAIRS, DEPARTMENT OF / 252-NETWORK CONTRACT OFFICE 12 (36C252)",
+      "official_notice_url": "https://sam.gov/opp/8344bc5bb078401a87cd68c35c398963/view",
+      "response_deadline": "2026-12-10T10:00:00-06:00",
+      "naics": "561730",
+      "state": "WI",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Solicitation"
+    },
+    {
+      "title": "Northern Research Station Irvine Lab Snow Plowing and Ice Removal",
+      "buyer": "AGRICULTURE, DEPARTMENT OF / FOREST SERVICE / WALLOWA WHITMAN NATIONAL FOREST",
+      "official_notice_url": "https://sam.gov/opp/d24e3bf678c04995a191257b45bfb7e0/view",
+      "response_deadline": "2026-12-10T13:00:00-05:00",
+      "naics": "561730",
+      "state": "PA",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    },
+    {
+      "title": "Snow Removal and Landscaping Services at Multiple FAA Facilities in Nashua, NH",
+      "buyer": "TRANSPORTATION, DEPARTMENT OF / FEDERAL AVIATION ADMINISTRATION / 697DCK REGIONAL ACQUISITIONS SVCS",
+      "official_notice_url": "https://sam.gov/opp/d8fdf7726656456cbca96765437d92ad/view",
+      "response_deadline": "2026-12-15T15:00:00-05:00",
+      "naics": "561730",
+      "state": "NH",
+      "set_aside": "SBA: Small Business Set Aside - Total",
+      "notice_type": "Combined Synopsis/Solicitation"
+    }
+  ],
+  "observed_display": "November 28, 2026 at 21:24 UTC",
+  "source_modified_display": "November 28, 2026 at 04:30 UTC",
+  "industries": [
+    {
+      "name": "Janitorial services",
+      "short": "janitorial",
+      "code": "561720",
+      "count": 11,
+      "path": "/us/janitorial-contracts"
+    },
+    {
+      "name": "Plumbing, heating and air-conditioning contractors",
+      "short": "HVAC",
+      "code": "238220",
+      "count": 25,
+      "path": "/us/hvac-contracts"
+    },
+    {
+      "name": "Landscaping services",
+      "short": "grounds maintenance",
+      "code": "561730",
+      "count": 8,
+      "path": "/us/grounds-maintenance-contracts"
+    }
+  ],
+  "canonical_context": "https://getcontractalerts.com/insights/federal-facilities-contracts-2026-11-28",
+  "opportunities_csv_sha256": "f8b091c63019ab9f2157552941daac9fa0bf311c1e290a1431b8203dc88161ad"
+}
