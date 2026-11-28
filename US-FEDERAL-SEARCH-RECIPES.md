@@ -12,6 +12,7 @@ Use these terms as separate searches, then compare the results. Enter the indust
 | --- | --- | --- | --- |
 | Janitorial and custodial services | 561720 | janitorial services; custodial services; office cleaning | Building list, floor areas, cleaning frequency, supplied equipment and contract term |
 | Plumbing, heating and air conditioning | 238220 | HVAC replacement; plumbing installation; heating and cooling | Equipment specifications, shutdown windows, controls, installation and service scope |
+| Landscaping and grounds maintenance | 561730 | grounds maintenance; landscaping; mowing; vegetation control | Actual sites, seasonal task frequencies, materials and snow/ice response |
 | Electrical installation and servicing | 238210 | electrical installation; wiring upgrades; lighting replacement | Circuits, drawings, shutdown arrangements, testing and commissioning |
 | Commercial and institutional building work | 236220 | building renovation; facility construction; design-build | Drawings, project phasing, site visit, work in occupied buildings and stated bonding requirements |
 | IT services | 541512 / 541513 / 541519 | systems integration; computer facilities management; IT support | Supported systems, on-site staffing, support hours, response times and access requirements |
@@ -41,6 +42,7 @@ For small-business opportunities, compare the notice’s assigned NAICS and size
 
 - [Search current federal opportunities by NAICS code and state](https://getcontractalerts.com/us/naics-contract-alerts).
 - Browse [janitorial](https://getcontractalerts.com/us/janitorial-contracts), [plumbing and HVAC](https://getcontractalerts.com/us/hvac-contracts), [electrical](https://getcontractalerts.com/us/electrical-contracts), [building construction](https://getcontractalerts.com/us/building-construction-contracts) or [IT service](https://getcontractalerts.com/us/it-contracts) notices.
+- Use the [facilities bid-review pack](US-FEDERAL-FACILITIES-REVIEW.md) for janitorial, HVAC and grounds-maintenance checklists, worked examples and free worksheets.
 - [Compare free SAM.gov notifications with business matching](https://getcontractalerts.com/guides/sam-gov-alerts-vs-business-matching).
 
 To receive opportunities matched to your business, [start federal contract alerts](https://getcontractalerts.com/tender-alerts/us-federal?utm_source=github&utm_medium=owned_resource&utm_campaign=us_federal_search_20261128&utm_content=search_recipes#signup). Add your website or describe your work. Get Contract Alerts checks daily and emails new matches Monday to Friday, with the buyer, deadline, location, match explanation and official link. Start with 7 days free, then US$5/month. No card needed to start.

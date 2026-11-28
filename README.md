@@ -1,10 +1,18 @@
-# Public contract search resources and European tender data
+# Public contract search resources and procurement data
 
 Published by [Get Contract Alerts](https://getcontractalerts.com/). Find official procurement sources, use practical search resources for UK, European and US federal work, and inspect dated European aggregate counts from our imports.
 
 ## Find US federal contracts for your business
 
-Use the [federal contract search recipes](US-FEDERAL-SEARCH-RECIPES.md) for janitorial, plumbing/HVAC, electrical, building construction and IT services. Each recipe pairs NAICS codes and service terms with the scope details to review. Download the [blank opportunity review sheet](worksheets/us-federal-opportunity-review.csv) and [search current federal notices by NAICS and state](https://getcontractalerts.com/us/naics-contract-alerts).
+Use the [federal contract search recipes](US-FEDERAL-SEARCH-RECIPES.md) for janitorial, plumbing/HVAC, landscaping, electrical, building construction and IT services. Each recipe pairs NAICS codes and service terms with the scope details to review. Download the [blank opportunity review sheet](worksheets/us-federal-opportunity-review.csv) and [search current federal notices by NAICS and state](https://getcontractalerts.com/us/naics-contract-alerts).
+
+## Review a US federal facilities bid
+
+Use the [federal facilities review pack](US-FEDERAL-FACILITIES-REVIEW.md) for three different work packages: janitorial staffing and BPA orders, HVAC systems and amendments, and landscaping routes and seasonal snow response. Each industry has a free CSV worksheet and a source-linked worked example.
+
+The [November 28 facilities snapshot](us-federal-snapshots/20261128T212436Z/) contains 44 public solicitation records: 11 janitorial, 25 plumbing/HVAC and 8 landscaping. [Read the analysis and method](https://getcontractalerts.com/insights/federal-facilities-contracts-2026-11-28), download the records, or use the current industry pages linked from the review pack.
+
+Run `python verify_us_federal.py` to check the public field list, counts, official URLs, response deadlines, CSV/JSON agreement, data-package schema, worksheets and file hashes. This verifies the saved selection's internal consistency; review the official notice and latest amendments before acting.
 
 ## Choose your country and business type
 

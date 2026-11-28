@@ -1,0 +1,80 @@
+{
+  "profile": "tabular-data-package",
+  "name": "us-federal-facilities-opportunities-20261128",
+  "title": "US federal janitorial, HVAC and landscaping solicitations: November 28, 2026",
+  "description": "44 source-linked public solicitation records for NAICS 561720, 238220 and 561730, captured at 21:24 UTC with more than three days to respond.",
+  "homepage": "https://getcontractalerts.com/insights/federal-facilities-contracts-2026-11-28",
+  "created": "2026-11-28T21:24:36.516149+00:00",
+  "keywords": [
+    "US federal contracts",
+    "SAM.gov",
+    "janitorial",
+    "HVAC",
+    "landscaping",
+    "NAICS"
+  ],
+  "sources": [
+    {
+      "title": "SAM.gov daily public contract opportunities",
+      "path": "https://sam.gov/data-services/Contract%20Opportunities/daily"
+    },
+    {
+      "title": "SAM.gov terms of use",
+      "path": "https://sam.gov/about/terms-of-use"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Get Contract Alerts",
+      "path": "https://getcontractalerts.com/",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "opportunities",
+      "path": "opportunities.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:f8b091c63019ab9f2157552941daac9fa0bf311c1e290a1431b8203dc88161ad",
+      "schema": {
+        "fields": [
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "buyer",
+            "type": "string"
+          },
+          {
+            "name": "official_notice_url",
+            "type": "string"
+          },
+          {
+            "name": "response_deadline",
+            "type": "string"
+          },
+          {
+            "name": "naics",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "set_aside",
+            "type": "string"
+          },
+          {
+            "name": "notice_type",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "official_notice_url"
+      }
+    }
+  ]
+}
