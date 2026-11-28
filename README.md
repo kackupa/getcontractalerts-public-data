@@ -1,6 +1,10 @@
-# European public tender sources and imported-notice data
+# Public contract search resources and European tender data
 
-Published by [Contract Alerts](https://getcontractalerts.com/), an independent service matching public tenders to small businesses across Europe. Find sources, use free supplier resources and inspect dated aggregate counts from our imports. These are first-party resources, not an official publication, a complete procurement dataset or evidence of contracts won.
+Published by [Get Contract Alerts](https://getcontractalerts.com/). Find official procurement sources, use practical search resources for UK, European and US federal work, and inspect dated European aggregate counts from our imports.
+
+## Find US federal contracts for your business
+
+Use the [federal contract search recipes](US-FEDERAL-SEARCH-RECIPES.md) for janitorial, plumbing/HVAC, electrical, building construction and IT services. Each recipe pairs NAICS codes and service terms with the scope details to review. Download the [blank opportunity review sheet](worksheets/us-federal-opportunity-review.csv) and [search current federal notices by NAICS and state](https://getcontractalerts.com/us/naics-contract-alerts).
 
 ## Choose your country and business type
 
@@ -96,8 +100,7 @@ The broad classification totals above are not ready-made lists of contracts your
 Our [supplier reading notes](SUPPLIER-RESOURCES.md) explain that distinction and link to free official
 search instructions, a free bid/no-bid checklist in browser and printable formats, current cleaning,
 grounds-maintenance, IT-support and refurbishment notice lists,
-and a comparison of free alerts with paid matching. These resources are published by Contract Alerts;
-they are not independent reviews or government endorsements. The dated snapshot files remain unchanged.
+and a comparison of free alerts with paid matching. The dated snapshot files retain their original definitions and source attribution.
 
 ## Sources and reuse
 
@@ -121,5 +124,3 @@ For corrections, open a repository issue with the snapshot timestamp and the fie
 ## Cleaning tender search recipes
 
 Five official CPV classifications, keyword starting points and a business brief to adapt. [Open the practical search sheet](CLEANING-SEARCH-RECIPES.md), with official sources and the full council-cleaning guide.
-
-Published by the service operator. This educational resource does not alter the dated aggregate data or establish independent endorsement.
