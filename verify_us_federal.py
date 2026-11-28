@@ -100,9 +100,37 @@ def verify():
         for row in rows:
             assert row["review_item"] and row["what_to_record"]
             assert row["source_document_and_revision"] == row["notes_or_next_action"] == ""
+
+    manifest_name = "worksheets/federal-bid-review-manifest-20261128.json"
+    manifest = json.loads((ROOT / manifest_name).read_text(encoding="utf-8"))
+    assert manifest_name in checksums
+    assert set(manifest) == {"schema", "publisher", "edition", "paper", "source_csv_hash_method", "documents"}
+    assert manifest["schema"] == "us-federal-printable-bid-review-1.0"
+    assert manifest["publisher"] == "Get Contract Alerts" and manifest["edition"] == "2026-11-28"
+    assert manifest["paper"] == "US Letter (8.5 x 11 inches)"
+    assert manifest["source_csv_hash_method"] == "SHA-256 after normalizing CRLF line endings to LF"
+    assert [doc["industry"] for doc in manifest["documents"]] == ["janitorial", "hvac", "grounds"]
+    for doc in manifest["documents"]:
+        assert set(doc) == {"industry", "pdf", "pdf_sha256", "page_count", "paper", "review_items",
+                            "source_csv", "source_csv_lf_sha256", "guide_url"}
+        industry = doc["industry"]
+        assert doc["pdf"] == f"federal-{industry}-bid-review.pdf"
+        assert doc["source_csv"] == f"worksheets/federal-{industry}-bid-review.csv"
+        assert doc["page_count"] == 1 and doc["paper"] == "US Letter" and doc["review_items"] == 8
+        guide_key = "grounds-maintenance" if industry == "grounds" else industry
+        assert doc["guide_url"] == f"https://getcontractalerts.com/guides/federal-{guide_key}-bid-checklist"
+        pdf_name = "worksheets/" + doc["pdf"]
+        pdf_bytes = (ROOT / pdf_name).read_bytes()
+        assert pdf_name in checksums
+        assert pdf_bytes.startswith(b"%PDF-") and pdf_bytes.rstrip().endswith(b"%%EOF")
+        assert len(re.findall(rb"/Type\s*/Page\b", pdf_bytes)) == 1, pdf_name
+        assert re.search(rb"/MediaBox\s*\[\s*0\s+0\s+612\s+792\s*\]", pdf_bytes), pdf_name
+        assert hashlib.sha256(pdf_bytes).hexdigest() == doc["pdf_sha256"] == checksums[pdf_name]
+        csv_bytes = (ROOT / doc["source_csv"]).read_bytes().replace(b"\r\n", b"\n")
+        assert hashlib.sha256(csv_bytes).hexdigest() == doc["source_csv_lf_sha256"]
     print("PASS US federal: 44 unique records (11 janitorial, 25 HVAC, 8 landscaping); "
           "exact public-field allowlists, official URLs, deadlines, CSV/JSON/schema/hash agreement; "
-          "three blank eight-item worksheets and publication checksums")
+          "three blank eight-item CSV worksheets, one-page US-Letter PDFs, printable manifest and publication checksums")
 
 
 if __name__ == "__main__":

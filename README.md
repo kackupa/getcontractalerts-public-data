@@ -10,9 +10,17 @@ Use the [federal contract search recipes](US-FEDERAL-SEARCH-RECIPES.md) for jani
 
 Use the [federal facilities review pack](US-FEDERAL-FACILITIES-REVIEW.md) for three different work packages: janitorial staffing and BPA orders, HVAC systems and amendments, and landscaping routes and seasonal snow response. Each industry has a free CSV worksheet and a source-linked worked example.
 
+Print a one-page US-Letter worksheet with eight specific review checks and ruled space for the source document, findings and next action:
+
+- Janitorial: [printable PDF](worksheets/federal-janitorial-bid-review.pdf) or [editable CSV](worksheets/federal-janitorial-bid-review.csv).
+- Plumbing/HVAC: [printable PDF](worksheets/federal-hvac-bid-review.pdf) or [editable CSV](worksheets/federal-hvac-bid-review.csv).
+- Grounds maintenance: [printable PDF](worksheets/federal-grounds-bid-review.pdf) or [editable CSV](worksheets/federal-grounds-bid-review.csv).
+
+The [printable worksheet manifest](worksheets/federal-bid-review-manifest-20261128.json) records PDF hashes, source CSV hashes and the matching guide URLs.
+
 The [November 28 facilities snapshot](us-federal-snapshots/20261128T212436Z/) contains 44 public solicitation records: 11 janitorial, 25 plumbing/HVAC and 8 landscaping. [Read the analysis and method](https://getcontractalerts.com/insights/federal-facilities-contracts-2026-11-28), download the records, or use the current industry pages linked from the review pack.
 
-Run `python verify_us_federal.py` to check the public field list, counts, official URLs, response deadlines, CSV/JSON agreement, data-package schema, worksheets and file hashes. This verifies the saved selection's internal consistency; review the official notice and latest amendments before acting.
+Run `python verify_us_federal.py` to check the public field list, counts, official URLs, response deadlines, CSV/JSON agreement, data-package schema, blank CSV worksheets, printable PDF manifest and file hashes. This verifies the saved selection's internal consistency; review the official notice and latest amendments before acting.
 
 ## Choose your country and business type
 

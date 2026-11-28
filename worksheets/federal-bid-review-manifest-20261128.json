@@ -1,0 +1,42 @@
+{
+  "schema": "us-federal-printable-bid-review-1.0",
+  "publisher": "Get Contract Alerts",
+  "edition": "2026-11-28",
+  "paper": "US Letter (8.5 x 11 inches)",
+  "source_csv_hash_method": "SHA-256 after normalizing CRLF line endings to LF",
+  "documents": [
+    {
+      "industry": "janitorial",
+      "pdf": "federal-janitorial-bid-review.pdf",
+      "pdf_sha256": "1038048e808399f9c82b502ea19a00ad2c8d35831a73a7ba755dbc4bc3380f57",
+      "page_count": 1,
+      "paper": "US Letter",
+      "review_items": 8,
+      "source_csv": "worksheets/federal-janitorial-bid-review.csv",
+      "source_csv_lf_sha256": "f4c67210cc4414c67837514c2d8a7e678ac97a201972fdb7e69869c08b0ddb78",
+      "guide_url": "https://getcontractalerts.com/guides/federal-janitorial-bid-checklist"
+    },
+    {
+      "industry": "hvac",
+      "pdf": "federal-hvac-bid-review.pdf",
+      "pdf_sha256": "4adf3015a750a4b57eaad98f8a426a5860a88caf2b1df3d2f7b50466a54f6cea",
+      "page_count": 1,
+      "paper": "US Letter",
+      "review_items": 8,
+      "source_csv": "worksheets/federal-hvac-bid-review.csv",
+      "source_csv_lf_sha256": "f17c022ea4d0f71f221fc49f0792cca49137c3e8da22aa4a53781ec342d8e483",
+      "guide_url": "https://getcontractalerts.com/guides/federal-hvac-bid-checklist"
+    },
+    {
+      "industry": "grounds",
+      "pdf": "federal-grounds-bid-review.pdf",
+      "pdf_sha256": "0727a2686899eec02a4e859ddb106ef0b5df67d4aac68899ea8c2cd8764c7501",
+      "page_count": 1,
+      "paper": "US Letter",
+      "review_items": 8,
+      "source_csv": "worksheets/federal-grounds-bid-review.csv",
+      "source_csv_lf_sha256": "ad643dd3dd8ae1b8c756ab4ed2decd1e423a2174fbc57f676c7bbd0747e45b66",
+      "guide_url": "https://getcontractalerts.com/guides/federal-grounds-maintenance-bid-checklist"
+    }
+  ]
+}
