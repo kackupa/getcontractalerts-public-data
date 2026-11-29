@@ -1,12 +1,14 @@
 # Public contract search resources and procurement data
 
-Published by [Get Contract Alerts](https://getcontractalerts.com/). Find official procurement sources, use practical search resources for UK, European and US federal work, and inspect dated European aggregate counts from our imports.
+Published by [Get Contract Alerts](https://getcontractalerts.com/). Find official procurement sources, use practical search resources for UK, European and US federal work, and inspect dated European and US federal aggregate counts from our imports.
 
 [Find public contracts in the UK, USA and Germany](UK-US-GERMANY-SEARCH-ROUTES.md): practical searches, a weekly review routine, free worksheets, and matched alerts by email and in Slack.
 
 [Ausschreibungen in Deutschland im Team prüfen](GERMAN-TENDER-TEAM-TRIAGE.md): deutsche Vorlage für Unterlagen, Leistungsumfang, Bieterfragen und die gemeinsame Entscheidung, mit E-Mail- und Slack-Alerts.
 
 ## Find US federal contracts for your business
+
+The [29 November federal industry snapshot](SAM-INDUSTRY-SNAPSHOT-20261129.md) groups 3,296 imported active SAM records with future deadlines into 19 NAICS sectors. It includes the source checkpoint, original aggregate query receipt, downloadable sector counts and a deterministic verification script.
 
 Use the [federal contract search recipes](US-FEDERAL-SEARCH-RECIPES.md) for janitorial, plumbing/HVAC, landscaping, electrical, building construction and IT services. Each recipe pairs NAICS codes and service terms with the scope details to review. Download the [blank opportunity review sheet](worksheets/us-federal-opportunity-review.csv) and [search current federal notices by NAICS and state](https://getcontractalerts.com/us/naics-contract-alerts).
 

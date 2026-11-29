@@ -11,3 +11,7 @@ Reuse remains subject to that licence and its exclusions. This publication conta
 ## US federal facilities resources
 
 The US facilities batch adds selected public SAM.gov notice metadata and official notice URLs, alongside our original review text, worksheets and industry counts. The source is the daily public Contract Opportunities extract. Source metadata retains its source terms; the repository licence covers our original text and aggregation. See [SAM.gov terms of use](https://sam.gov/about/terms-of-use) and the dated snapshot’s source and capture fields.
+
+## US federal industry aggregates
+
+The dated SAM industry snapshot contains our original count aggregation, saved grouped-query receipt, classification mapping and explanatory text. Its source is the same public daily Contract Opportunities extract. This addition publishes no notice text, attachments, contact details or customer records. The repository licence covers our original aggregation and explanation.

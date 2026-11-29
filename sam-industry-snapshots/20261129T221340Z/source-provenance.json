@@ -1,0 +1,10 @@
+{
+  "source": "https://sam.gov/data-services/Contract%20Opportunities/daily",
+  "public_extract": "https://sam.gov/api/prod/fileextractservices/v1/api/download/Contract%20Opportunities/datagov/ContractOpportunitiesFullCSV.csv?privacy=Public",
+  "last_successful_import_checkpoint_utc": "2026-11-28T12:40:23.768316+00:00",
+  "health_read_after_count": true,
+  "fetch_error_present": false,
+  "source_available": true,
+  "terms": "https://sam.gov/about/terms-of-use",
+  "terms_reviewed_date": "2026-11-29"
+}

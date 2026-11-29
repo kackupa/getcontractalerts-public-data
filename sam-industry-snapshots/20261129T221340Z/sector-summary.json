@@ -1,0 +1,264 @@
+{
+  "schema_version": "sam-industry-aggregate-1.0",
+  "observed_at_utc": "2026-11-29T22:13:40.234382+00:00",
+  "source_provenance": {
+    "source": "https://sam.gov/data-services/Contract%20Opportunities/daily",
+    "public_extract": "https://sam.gov/api/prod/fileextractservices/v1/api/download/Contract%20Opportunities/datagov/ContractOpportunitiesFullCSV.csv?privacy=Public",
+    "last_successful_import_checkpoint_utc": "2026-11-28T12:40:23.768316+00:00",
+    "health_read_after_count": true,
+    "fetch_error_present": false,
+    "source_available": true,
+    "terms": "https://sam.gov/about/terms-of-use",
+    "terms_reviewed_date": "2026-11-29"
+  },
+  "raw_receipt_sha256": "64ee5aeea3fa464a2063dd3b9d674dde60aa164c1701df5947c34a535a6aebad",
+  "count_unit": "Imported active SAM notice records with a future or absent response deadline",
+  "geography_filter": null,
+  "minimum_response_days_filter": null,
+  "sector_classification_source": "https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html",
+  "grouping": "First two digits of the stored NAICS code; 31-33, 44-45 and 48-49 combined as NAICS sectors",
+  "totals": {
+    "record_count": 3296,
+    "unknown_deadline_count": 0,
+    "observed_prefixes": 23,
+    "sectors_with_records": 19
+  },
+  "sectors": [
+    {
+      "sector": "31-33",
+      "label": "Manufacturing",
+      "naics_prefixes": [
+        "31",
+        "32",
+        "33"
+      ],
+      "record_count": 1901,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=31",
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=32",
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=33"
+      ]
+    },
+    {
+      "sector": "23",
+      "label": "Construction",
+      "naics_prefixes": [
+        "23"
+      ],
+      "record_count": 427,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=23"
+      ]
+    },
+    {
+      "sector": "54",
+      "label": "Professional, Scientific, and Technical Services",
+      "naics_prefixes": [
+        "54"
+      ],
+      "record_count": 296,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=54"
+      ]
+    },
+    {
+      "sector": "56",
+      "label": "Administrative and Support and Waste Management and Remediation Services",
+      "naics_prefixes": [
+        "56"
+      ],
+      "record_count": 197,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=56"
+      ]
+    },
+    {
+      "sector": "81",
+      "label": "Other Services (except Public Administration)",
+      "naics_prefixes": [
+        "81"
+      ],
+      "record_count": 107,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=81"
+      ]
+    },
+    {
+      "sector": "53",
+      "label": "Real Estate and Rental and Leasing",
+      "naics_prefixes": [
+        "53"
+      ],
+      "record_count": 72,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=53"
+      ]
+    },
+    {
+      "sector": "48-49",
+      "label": "Transportation and Warehousing",
+      "naics_prefixes": [
+        "48",
+        "49"
+      ],
+      "record_count": 58,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=48",
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=49"
+      ]
+    },
+    {
+      "sector": "51",
+      "label": "Information",
+      "naics_prefixes": [
+        "51"
+      ],
+      "record_count": 50,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=51"
+      ]
+    },
+    {
+      "sector": "62",
+      "label": "Health Care and Social Assistance",
+      "naics_prefixes": [
+        "62"
+      ],
+      "record_count": 50,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=62"
+      ]
+    },
+    {
+      "sector": "61",
+      "label": "Educational Services",
+      "naics_prefixes": [
+        "61"
+      ],
+      "record_count": 27,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=61"
+      ]
+    },
+    {
+      "sector": "11",
+      "label": "Agriculture, Forestry, Fishing and Hunting",
+      "naics_prefixes": [
+        "11"
+      ],
+      "record_count": 22,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=11"
+      ]
+    },
+    {
+      "sector": "72",
+      "label": "Accommodation and Food Services",
+      "naics_prefixes": [
+        "72"
+      ],
+      "record_count": 22,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=72"
+      ]
+    },
+    {
+      "sector": "42",
+      "label": "Wholesale Trade",
+      "naics_prefixes": [
+        "42"
+      ],
+      "record_count": 21,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=42"
+      ]
+    },
+    {
+      "sector": "71",
+      "label": "Arts, Entertainment, and Recreation",
+      "naics_prefixes": [
+        "71"
+      ],
+      "record_count": 12,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=71"
+      ]
+    },
+    {
+      "sector": "22",
+      "label": "Utilities",
+      "naics_prefixes": [
+        "22"
+      ],
+      "record_count": 11,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=22"
+      ]
+    },
+    {
+      "sector": "52",
+      "label": "Finance and Insurance",
+      "naics_prefixes": [
+        "52"
+      ],
+      "record_count": 10,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=52"
+      ]
+    },
+    {
+      "sector": "92",
+      "label": "Public Administration",
+      "naics_prefixes": [
+        "92"
+      ],
+      "record_count": 6,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=92"
+      ]
+    },
+    {
+      "sector": "21",
+      "label": "Mining, Quarrying, and Oil and Gas Extraction",
+      "naics_prefixes": [
+        "21"
+      ],
+      "record_count": 4,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=21"
+      ]
+    },
+    {
+      "sector": "44-45",
+      "label": "Retail Trade",
+      "naics_prefixes": [
+        "44",
+        "45"
+      ],
+      "record_count": 3,
+      "unknown_deadline_count": 0,
+      "search_urls": [
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=44",
+        "https://getcontractalerts.com/us/naics-contract-alerts?naics=45"
+      ]
+    }
+  ]
+}
