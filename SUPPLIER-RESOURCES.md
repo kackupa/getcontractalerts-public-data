@@ -4,6 +4,10 @@ Published by Contract Alerts, updated 26 November 2026. These are first-party su
 this repository's dated aggregate snapshots. Contract Alerts sells a tender-matching
 subscription; the official search instructions and checklist linked here are free to use without signing up.
 
+## Search the UK, USA and Germany
+
+Use the [three-market search routes](UK-US-GERMANY-SEARCH-ROUTES.md) to choose a service search, review the buyer's requirements and record the next action. It links the existing UK, US federal and German guides, free worksheets and setup instructions for matched email and Slack alerts.
+
 ## Start with an actual notice, not a total
 
 A count in the saved CPV table is a broad classification total from our imports. Division `90` includes

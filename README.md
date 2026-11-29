@@ -2,6 +2,8 @@
 
 Published by [Get Contract Alerts](https://getcontractalerts.com/). Find official procurement sources, use practical search resources for UK, European and US federal work, and inspect dated European aggregate counts from our imports.
 
+[Find public contracts in the UK, USA and Germany](UK-US-GERMANY-SEARCH-ROUTES.md): practical searches, a weekly review routine, free worksheets, and matched alerts by email and in Slack.
+
 ## Find US federal contracts for your business
 
 Use the [federal contract search recipes](US-FEDERAL-SEARCH-RECIPES.md) for janitorial, plumbing/HVAC, landscaping, electrical, building construction and IT services. Each recipe pairs NAICS codes and service terms with the scope details to review. Download the [blank opportunity review sheet](worksheets/us-federal-opportunity-review.csv) and [search current federal notices by NAICS and state](https://getcontractalerts.com/us/naics-contract-alerts).
