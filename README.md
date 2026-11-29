@@ -10,6 +10,8 @@ Use the [federal contract search recipes](US-FEDERAL-SEARCH-RECIPES.md) for jani
 
 ## Review a US federal facilities bid
 
+Share new matches with your team using the [federal opportunity review card for Slack](US-FEDERAL-TEAM-TRIAGE.md). Copy the thread template to record the official source, amendment check, deadlines, decision and next action owner.
+
 Use the [federal facilities review pack](US-FEDERAL-FACILITIES-REVIEW.md) for three different work packages: janitorial staffing and BPA orders, HVAC systems and amendments, and landscaping routes and seasonal snow response. Each industry has a free CSV worksheet and a source-linked worked example.
 
 Print a one-page US-Letter worksheet with eight specific review checks and ruled space for the source document, findings and next action:
