@@ -4,6 +4,8 @@ Our saved catalogue contained **3,296 active SAM.gov records with future respons
 
 Published by [Get Contract Alerts](https://getcontractalerts.com/). Use this dated industry breakdown to choose a broad NAICS search, then narrow it to the service and places where your business works.
 
+**[Read the research report on Get Contract Alerts](https://getcontractalerts.com/insights/sam-industry-catalogue-2026-11-29).** This repository retains the source data, counting method and verification instructions below.
+
 ## Industry breakdown
 
 The three multi-prefix NAICS sectors are combined: manufacturing **31–33**, retail trade **44–45**, and transportation and warehousing **48–49**. Sector names follow the [US Census NAICS structure](https://www.census.gov/programs-surveys/economic-census/year/2022/guidance/understanding-naics.html).

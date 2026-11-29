@@ -8,7 +8,7 @@ Published by [Get Contract Alerts](https://getcontractalerts.com/). Find officia
 
 ## Find US federal contracts for your business
 
-The [29 November federal industry snapshot](SAM-INDUSTRY-SNAPSHOT-20261129.md) groups 3,296 imported active SAM records with future deadlines into 19 NAICS sectors. It includes the source checkpoint, original aggregate query receipt, downloadable sector counts and a deterministic verification script.
+The [29 November federal industry report](https://getcontractalerts.com/insights/sam-industry-catalogue-2026-11-29) groups 3,296 imported active SAM records with future deadlines into 19 NAICS sectors. The repository's [source data and methodology](SAM-INDUSTRY-SNAPSHOT-20261129.md) include the source checkpoint, original aggregate query receipt, downloadable sector counts and a deterministic verification script.
 
 Use the [federal contract search recipes](US-FEDERAL-SEARCH-RECIPES.md) for janitorial, plumbing/HVAC, landscaping, electrical, building construction and IT services. Each recipe pairs NAICS codes and service terms with the scope details to review. Download the [blank opportunity review sheet](worksheets/us-federal-opportunity-review.csv) and [search current federal notices by NAICS and state](https://getcontractalerts.com/us/naics-contract-alerts).
 
